@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-01",
-  "backfill_next_page": 567,
+  "backfill_next_page": 573,
   "games": [
     {
       "id": "5603920",
@@ -65,10 +65,9 @@
     {
       "id": "5585980",
       "genres": [
-        "アクション",
         "カジュアル"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585980/150a07f12e06a108dce7c782c4a80caa8deb3401/capsule_231x87.jpg?t=1796056557",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585980/150a07f12e06a108dce7c782c4a80caa8deb3401/capsule_231x87.jpg?t=1796062095",
       "title": "Bibliopyre",
       "date": "2026-11-30",
       "price": 528,
@@ -218,6 +217,15 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "5506290",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506290/9797293fe555f37b90825dabb4662fd52f4ca02f/capsule_231x87.jpg?t=1796064616",
+      "title": "Cast & Found",
+      "date": "2026-11-30",
+      "price": 2100,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "5504070",
       "genres": [
         "ストラテジー"
@@ -247,6 +255,29 @@
       "title": "Punch Through",
       "date": "2026-11-30",
       "price": 564,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "5469680",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469680/aaa267d10b1cc41477d679a82dfe3ce2d922875d/capsule_231x87.jpg?t=1796062517",
+      "title": "Seven Gates of Ur",
+      "date": "2026-11-30",
+      "price": 4200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "5467800",
+      "genres": [
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467800/d2be2ab52298590f3bcdbaef07694d7ce5b70835/capsule_231x87.jpg?t=1796061651",
+      "title": "The Glass Perimeter",
+      "date": "2026-11-30",
+      "price": 448,
       "checked": "2026-12-01"
     },
     {
@@ -283,6 +314,18 @@
       "title": "Toast Flipper",
       "date": "2026-11-30",
       "price": 477,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "5387110",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387110/11fd4a11423c2b2f5e0a4d9f688d8ba50789170b/capsule_231x87.jpg?t=1796061651",
+      "title": "Too. Many. Socks.",
+      "date": "2026-11-30",
+      "price": 718,
       "checked": "2026-12-01"
     },
     {
@@ -368,6 +411,30 @@
       "title": "Lootale Slash",
       "date": "2026-11-30",
       "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "5215220",
+      "genres": [
+        "アクション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215220/87d7439b16b745f6a3b6b8177ed5bd263853fb4f/capsule_231x87.jpg?t=1796064122",
+      "title": "Grimli & Friends",
+      "date": "2026-11-30",
+      "price": 1400,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "5195470",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195470/6f7933bbfde401d9665b478ceca71724dbba020d/capsule_231x87.jpg?t=1796061650",
+      "title": "Crumbs & Beats",
+      "date": "2026-11-30",
+      "price": 634,
       "checked": "2026-12-01"
     },
     {
@@ -499,14 +566,37 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "4961310",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961310/97d532f3247696a11f0fc9c23cb3708502f59b4f/capsule_231x87.jpg?t=1796061664",
+      "title": "Terrahold",
+      "date": "2026-11-30",
+      "price": 760,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "4869280",
       "genres": [
         "ストラテジー"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869280/3a33ff646b6b8755c877fe020061b302169012bb/capsule_231x87.jpg?t=1796056578",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869280/3a33ff646b6b8755c877fe020061b302169012bb/capsule_231x87.jpg?t=1796061295",
       "title": "Defender of Darkness",
       "date": "2026-11-30",
       "price": 699,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "4839050",
+      "genres": [
+        "ホラー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839050/001d01e303c168999d32134cfb73dbe30872edc8/capsule_231x87.jpg?t=1796061323",
+      "title": "Altitude Zero",
+      "date": "2026-11-30",
+      "price": 837,
       "checked": "2026-12-01"
     },
     {
@@ -570,6 +660,29 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "4561890",
+      "genres": [
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561890/7b8abce1900310856c14d69ed90f3d134c1f00d4/capsule_231x87.jpg?t=1796061651",
+      "title": "Pastry Pile Up",
+      "date": "2026-11-30",
+      "price": 977,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "4536960",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4536960/a1eb3e00d710697a38ba00abeb8613aec7355510/capsule_231x87.jpg?t=1796061849",
+      "title": "Brewery Simulator",
+      "date": "2026-11-30",
+      "price": 1120,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "4505410",
       "genres": [
         "ストラテジー",
@@ -591,6 +704,15 @@
       "title": "ハコニワデンキ Hakoniwa Electric",
       "date": "2026-11-30",
       "price": 540,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "4388690",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4388690/7345c52e5ca4d8889a6be97b50cfb58d9f359c7f/capsule_231x87.jpg?t=1796061766",
+      "title": "Poor Samantha: 広場恐怖症のビジュアルノベル",
+      "date": "2026-11-30",
+      "price": 336,
       "checked": "2026-12-01"
     },
     {
@@ -705,6 +827,15 @@
       "title": "Cinema Simulator 2027",
       "date": "2026-11-30",
       "price": 840,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2872600",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2872600/95dcddf27a1a4c189991bf286567096c6edc4803/capsule_231x87.jpg?t=1796063750",
+      "title": "Colonies of The Remnant",
+      "date": "2026-11-30",
+      "price": 1350,
       "checked": "2026-12-01"
     },
     {
@@ -11432,18 +11563,6 @@
       "title": "東方チェス",
       "date": "2026-11-16",
       "price": 336,
-      "checked": "2026-11-26"
-    },
-    {
-      "id": "5469680",
-      "genres": [
-        "シミュレーション",
-        "ストラテジー"
-      ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5469680/dc21a097dbe68009a57f079d2a3aa033675d8236/capsule_231x87.jpg?t=1795321133",
-      "title": "Seven Gates of Ur",
-      "date": "2026-11-16",
-      "price": 1680,
       "checked": "2026-11-26"
     },
     {
@@ -84469,17 +84588,6 @@
       "title": "Minesweep Together",
       "date": "2026-07-17",
       "price": 700,
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "2872600",
-      "genres": [
-        "アクション"
-      ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2872600/95dcddf27a1a4c189991bf286567096c6edc4803/capsule_231x87.jpg?t=1784301320",
-      "title": "Colonies of The Remnant",
-      "date": "2026-07-17",
-      "price": 1800,
       "checked": "2026-11-28"
     },
     {
@@ -161906,6 +162014,41 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "3981260",
+      "genres": [
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3981260/90ed22853409c6240bbf83668cbe656e90921d59/capsule_231x87.jpg?t=1795553638",
+      "title": "Anime Dream Match: Predators",
+      "date": "2025-09-11",
+      "price": 280,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3950540",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950540/e1d495119195df7df21adb2c9f20ed635a9820e1/capsule_231x87.jpg?t=1787320546",
+      "title": "One Hit Wizard",
+      "date": "2025-09-11",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3948570",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3948570/01b07f56281487fdad4821fe26e091eb4d5b5cc2/capsule_231x87.jpg?t=1781641386",
+      "title": "Seema's Pogo",
+      "date": "2025-09-11",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "3944810",
       "genres": [
         "アクション",
@@ -161930,12 +162073,36 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "3838140",
+      "genres": [
+        "アクション",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3838140/e3a50cf750bdc43890b6f82e3df198a7e761d052/capsule_231x87.jpg?t=1758860242",
+      "title": "Unicycle Sheep",
+      "date": "2025-09-11",
+      "price": 135,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "3813590",
       "genres": [
         "RPG"
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3813590/b890476cce58da92b02567328ad0ad4730b6a869/capsule_231x87_japanese.jpg?t=1776742064",
       "title": "サマナーズウォー：ラッシュ",
+      "date": "2025-09-11",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3809620",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809620/12011cc9230888b59c04236e30a2a203652b62b4/capsule_231x87.jpg?t=1795155514",
+      "title": "100 Cats Lost in Thailand Find & Color",
       "date": "2025-09-11",
       "price": 0,
       "checked": "2026-12-01"
@@ -161982,6 +162149,18 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "3724440",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724440/937c9145d97378a8aa22e265916257027438eb89/capsule_231x87.jpg?t=1785924182",
+      "title": "Not Not 2 - A Brain Challenge",
+      "date": "2025-09-11",
+      "price": 524,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "3621700",
       "genres": [
         "アドベンチャー",
@@ -161992,6 +162171,17 @@
       "title": "Try To Drive",
       "date": "2025-09-11",
       "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3585800",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585800/b983c72b34293d9ca390066178ed481110769812/capsule_231x87.jpg?t=1789527047",
+      "title": "Keep Digging / キープディギング",
+      "date": "2025-09-11",
+      "price": 850,
       "checked": "2026-12-01"
     },
     {
@@ -162006,12 +162196,46 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "3481240",
+      "genres": [
+        "RPG",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3481240/d18e1c2be93b36a19de1400acce455acf7a7e02b/capsule_231x87_japanese.jpg?t=1789019348",
+      "title": "ハニートラップ・エスケープ~悪役一家と囚われのお屋敷~",
+      "date": "2025-09-11",
+      "price": 1980,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3469230",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3469230/a02460546c84026881772b83db9e36cffb877c65/capsule_231x87_japanese.jpg?t=1757602152",
+      "title": "Baki Hanma: Blood Arena",
+      "date": "2025-09-11",
+      "price": 3400,
+      "checked": "2026-12-01"
+    },
+    {
       "id": "3344770",
       "genres": [
         "アクション"
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3344770/04b42d1339b76cd9fd25a8513161e058f207f003/capsule_231x87.jpg?t=1782584701",
       "title": "Axe & Bow Land",
+      "date": "2025-09-11",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3300760",
+      "genres": [
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3300760/9ef9742e9aa212d2bd3783ae642cf3b0f25278e6/capsule_231x87_japanese.jpg?t=1790235686",
+      "title": "ルートメイジ (LootMage)",
       "date": "2025-09-11",
       "price": 1200,
       "checked": "2026-12-01"
@@ -162036,6 +162260,15 @@
       "title": "Chrono Gear: Warden of Time",
       "date": "2025-09-11",
       "price": 1800,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2928690",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928690/6451864390dc0af377f97bf1c61ebd7bd5f154b5/capsule_231x87_japanese.jpg?t=1764821350",
+      "title": "聖杖魔女の審判",
+      "date": "2025-09-11",
+      "price": 432,
       "checked": "2026-12-01"
     },
     {
@@ -162081,7 +162314,1486 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1232220/8389c33bd48c577bea5e5fe2a58f77475e627988/capsule_231x87.jpg?t=1792510474",
       "title": "Professional Fishing 2",
       "date": "2025-09-11",
-      "price": 1902,
+      "price": 2800,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3976540",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3976540/81d5664500904cd5a3c7a8814ae1d36e8af43114/capsule_231x87.jpg?t=1760249006",
+      "title": "Defense X",
+      "date": "2025-09-10",
+      "price": 10900,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3967360",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967360/61992e6273dd622e7e7b1daec623a3ebf4a2a167/capsule_231x87.jpg?t=1757553618",
+      "title": "HYPERTRASH　～極限ブチギレ請求書～",
+      "date": "2025-09-10",
+      "price": 800,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3953080",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3953080/c25a7978d8c4ef0ebc766a65ad98b8efea8705a5/capsule_231x87_japanese.jpg?t=1776861680",
+      "title": "メロンポンポン",
+      "date": "2025-09-10",
+      "price": 280,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3950160",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950160/de270b6f7fcc44b175cd8b5abb0c9ce97cd5bb39/capsule_231x87.jpg?t=1787934587",
+      "title": "Nestling Rush",
+      "date": "2025-09-10",
+      "price": 350,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3928650",
+      "genres": [
+        "アクション",
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3928650/7c3f48d2c184c5e4d9118d3c083ba1166c5fe717/capsule_231x87_japanese.jpg?t=1776302200",
+      "title": "作って！パンケーキ",
+      "date": "2025-09-10",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3907330",
+      "genres": [
+        "RPG",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907330/721c7b2796ec79a4a9e8672c4dd9768d55c5d5e1/capsule_231x87.jpg?t=1757488333",
+      "title": "State of Survival: Last Warrior",
+      "date": "2025-09-10",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3783500",
+      "genres": [
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3783500/01852fdd904bf02732d9380e5512c517c4c5c8c3/capsule_231x87.jpg?t=1774227755",
+      "title": "Hot Stakes Casino - American Roulette",
+      "date": "2025-09-10",
+      "price": 175,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3712680",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3712680/93a5bef068a10b2a76ab673cdf748e7905c3c5d2/capsule_231x87_japanese.jpg?t=1757516209",
+      "title": "Pixel Game Maker Series WEAPON USER",
+      "date": "2025-09-10",
+      "price": 800,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3686940",
+      "genres": [
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3686940/1d87ac559a800f25e25d13580c0448f02d3134eb/capsule_231x87.jpg?t=1790048793",
+      "title": "Uncanny Tales: 1992",
+      "date": "2025-09-10",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3449040",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3449040/e6f984554dfcf2431a234976d369c9436537a294/capsule_231x87_japanese.jpg?t=1787869554",
+      "title": "マジックチキン 2",
+      "date": "2025-09-10",
+      "price": 686,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3239650",
+      "genres": [
+        "スポーツ",
+        "レース"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3239650/52e11fed47ebcd5d8ea56cabbe2a99a92dd250ca/capsule_231x87.jpg?t=1769613530",
+      "title": "Garfield Kart 2 - All You Can Drift",
+      "date": "2025-09-10",
+      "price": 2950,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3032830",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032830/b2302fc46adb1c4f5f86362e829881f269dad38a/capsule_231x87.jpg?t=1795851892",
+      "title": "Katanaut",
+      "date": "2025-09-10",
+      "price": 2000,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2719750",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719750/03db34eb977d62fc1cce1a16e0016f9cbad57c39/capsule_231x87_japanese.jpg?t=1795001344",
+      "title": "Star Birds",
+      "date": "2025-09-10",
+      "price": 2300,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2444750",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444750/244d00ca528830d5b29ecec839d40b1658843a56/capsule_231x87_alt_assets_5.jpg?t=1790918045",
+      "title": "Shape of Dreams",
+      "date": "2025-09-10",
+      "price": 1960,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2292870",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2292870/31b1c7ac2130631cd6625f9d979adc7768d4f28b/capsule_231x87.jpg?t=1772980188",
+      "title": "Eternal Rising",
+      "date": "2025-09-10",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2134560",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134560/ec1de88adc8d881a699c9e46c9cde19799d53de3/capsule_231x87.jpg?t=1757558852",
+      "title": "9th Sentinel Sisters",
+      "date": "2025-09-10",
+      "price": 880,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1509970",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509970/6b6ecf19aa10732a7c5e8d343648feff02d9c4cd/capsule_231x87.jpg?t=1757579875",
+      "title": "Celestial Empire: Prologue",
+      "date": "2025-09-10",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3960530",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3960530/c66e71d90f62eed2ebb4f4497c5d89c227ceeecd/capsule_231x87.jpg?t=1795643433",
+      "title": "Vixes",
+      "date": "2025-09-09",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3941460",
+      "genres": [
+        "アドベンチャー",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3941460/5d3423172971e635cc917ef70d1d4ef39fd7469c/capsule_231x87.jpg?t=1778172525",
+      "title": "Backpackwar",
+      "date": "2025-09-09",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3753060",
+      "genres": [
+        "スポーツ",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753060/b92955bca2fc9d000d813d53891b49e1e1da2f8e/capsule_231x87.jpg?t=1796045540",
+      "title": "Disc Golf City",
+      "date": "2025-09-09",
+      "price": 920,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3682070",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3682070/6d153a6fd060cd5237174ff446295bafc04a75f6/capsule_231x87.jpg?t=1757427664",
+      "title": "Widget Warriors",
+      "date": "2025-09-09",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3518730",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3518730/335beb9385bcce401c2e63b6734d25eadc688e15/capsule_231x87.jpg?t=1782132927",
+      "title": "Nuice Industries",
+      "date": "2025-09-09",
+      "price": 920,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3421810",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421810/5bb43e2b183ee0c81a33bf89e8d4bf8243f822ad/capsule_231x87.jpg?t=1790557199",
+      "title": "Manalia Notes -A memory of innocence-",
+      "date": "2025-09-09",
+      "price": 400,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3323860",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323860/3ce16d3eab4127cee50e3680a286ebb89e33a5b5/capsule_231x87.jpg?t=1757437104",
+      "title": "Jelly Farm",
+      "date": "2025-09-09",
+      "price": 845,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3293480",
+      "genres": [
+        "アドベンチャー",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293480/155425add246f65a487dd58dad27e8b51f40fae0/capsule_231x87.jpg?t=1757413922",
+      "title": "不思議の大冒険 チルノ見参！２",
+      "date": "2025-09-09",
+      "price": 999,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3218790",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218790/38e0af8c3b0e57a1de72bec8ae49dd79dbb05296/capsule_231x87_japanese.jpg?t=1782466967",
+      "title": "こふんは生きている　ーマホロヴァ・クラブの死体さがしー",
+      "date": "2025-09-09",
+      "price": 980,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2811530",
+      "genres": [
+        "アドベンチャー",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811530/580554a601f8f57a514d67cd05574f0a5e1f4e06/capsule_231x87.jpg?t=1783531304",
+      "title": "Candy Shop Simulator",
+      "date": "2025-09-09",
+      "price": 555,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2758810",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2758810/a088b8e18bc943ce24c194c72669142588f13282/capsule_231x87.jpg?t=1795128272",
+      "title": "異能マスカレイド Deadly Wonderland",
+      "date": "2025-09-09",
+      "price": 1300,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2072560",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072560/a1fc9f0be41681d15c0b638f0d1b9b22bd22c990/capsule_231x87.jpg?t=1788933613",
+      "title": "ドラゴンボール ゲキシン スクアドラ",
+      "date": "2025-09-09",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1669480",
+      "genres": [
+        "アクション",
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669480/b431a153a3f2c79b99004c32189bfd0c54c09858/capsule_231x87.jpg?t=1794473036",
+      "title": "ファイアファイティングシミュレ一タ一　イグナイト",
+      "date": "2025-09-09",
+      "price": 1950,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3954080",
+      "genres": [
+        "シミュレーション",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3954080/c1c7335f7372473613f543e6ea596ab7ae8362c9/capsule_231x87.jpg?t=1763241900",
+      "title": "Buscabit: A treasure hunter adventure",
+      "date": "2025-09-08",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3950330",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950330/7aaa8581daa6ca184753e8d097f2e82c27821854/capsule_231x87.jpg?t=1795405038",
+      "title": "지구를 구하던가 말던가",
+      "date": "2025-09-08",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3946070",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946070/ec745ff0651f6b7367838428f72e009abbc90c35/capsule_231x87_japanese.jpg?t=1757333058",
+      "title": "ダンカディロ",
+      "date": "2025-09-08",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3902590",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3902590/1ad43c7b4cc541a1d5386989393d81636447b34f/capsule_231x87.jpg?t=1759152442",
+      "title": "Sweet Dreams Café",
+      "date": "2025-09-08",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3811420",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3811420/8f34c3a8c5f83c9dda349cdd60a428c0d247db28/capsule_231x87.jpg?t=1757320761",
+      "title": "Transit King Tycoon",
+      "date": "2025-09-08",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3797840",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー",
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797840/f0a2089d342eafc75cfad4a292923c0c7d82fc46/capsule_231x87.jpg?t=1758201237",
+      "title": "America VS America 美国反对美国",
+      "date": "2025-09-08",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3587010",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3587010/c90de333b254cb261a931237c8ff10c5022cdb25/capsule_231x87.jpg?t=1788971813",
+      "title": "Dice Battle: 3D Board Game",
+      "date": "2025-09-08",
+      "price": 599,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3586880",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3586880/cc9770834f333f971af84887876d76dcba85adf9/capsule_231x87.jpg?t=1788971648",
+      "title": "Sudoku Pro",
+      "date": "2025-09-08",
+      "price": 599,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3586670",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3586670/fffe61323a73fc10233ef27c5b5a937a92d2c363/capsule_231x87.jpg?t=1793641262",
+      "title": "Mahjong Solitaire Pro",
+      "date": "2025-09-08",
+      "price": 599,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3574680",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3574680/6720eef41854592176007b77eed5db9b7242591a/capsule_231x87.jpg?t=1793637294",
+      "title": "Gallery Theft",
+      "date": "2025-09-08",
+      "price": 1199,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3542490",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542490/62bf9c46c7115f6052430dc4a466ef56c72b16e1/capsule_231x87.jpg?t=1757358612",
+      "title": "Bubbler",
+      "date": "2025-09-08",
+      "price": 152,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3517550",
+      "genres": [
+        "シミュレーション",
+        "スポーツ",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517550/95ba9c12469c45352184b0e433c14b44f604f4ad/capsule_231x87.jpg?t=1793641456",
+      "title": "Fishing Pro Simulator",
+      "date": "2025-09-08",
+      "price": 699,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3514580",
+      "genres": [
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3514580/95a64c389a36855c7e7607cd2c13416f83a38b30/capsule_231x87.jpg?t=1793638283",
+      "title": "Golf Pro Simulator",
+      "date": "2025-09-08",
+      "price": 699,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3478050",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478050/c256e52169106a6dc5c0441e8607ac128a522abb/capsule_231x87_japanese.jpg?t=1783058959",
+      "title": "盛世天下：女帝への道I",
+      "date": "2025-09-08",
+      "price": 990,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3453600",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453600/6207a363f8d10224492e7e8e1cf19f8e5b86596a/capsule_231x87_japanese.jpg?t=1795828147",
+      "title": "Supercar Collection Simulator",
+      "date": "2025-09-08",
+      "price": 1500,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3208560",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/20dd1902d3b3534597eb3e6e9db2ba60037d3022/capsule_231x87.jpg?t=1787244792",
+      "title": "Trainatic",
+      "date": "2025-09-08",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3067890",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3067890/971cd9a73f941a6ecfdc18dfa624cb2b144a63d6/capsule_231x87.jpg?t=1762242764",
+      "title": "无尽星火 (Star Fire: Eternal Cycle)",
+      "date": "2025-09-08",
+      "price": 1900,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2904420",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904420/f0019a1b4ab287fa3ba1561f1476eb52a7173aff/capsule_231x87_japanese.jpg?t=1773924147",
+      "title": "おいしいマジックカー",
+      "date": "2025-09-08",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2358060",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358060/126551b8879bd8a05f68d6673af861ca724afec4/capsule_231x87.jpg?t=1785612230",
+      "title": "Card Artisan",
+      "date": "2025-09-08",
+      "price": 1400,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1777990",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1777990/48a496bda7ae821a615a485470928d384acc85ec/capsule_231x87.jpg?t=1764701708",
+      "title": "Ortharion : The Last Battle",
+      "date": "2025-09-08",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3675930",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3675930/371cab7ce1a301fb6218203f30287bb804598c27/capsule_231x87.jpg?t=1770999999",
+      "title": "Heroic Aegisio: Origins",
+      "date": "2025-09-07",
+      "price": 1050,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3656680",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656680/0e69b3e10ecfb23e3072640d24100b46d9553811/capsule_231x87.jpg?t=1757264415",
+      "title": "ゴールドと墓",
+      "date": "2025-09-07",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3488840",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488840/9838f562594454cbe16a0c1a50c9fc044204de71/capsule_231x87.jpg?t=1789339622",
+      "title": "Cats Are Money",
+      "date": "2025-09-07",
+      "price": 699,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3457230",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457230/25627732f2276013acda4bf898a1b55347687c97/capsule_231x87.jpg?t=1786446325",
+      "title": "Idle Critter Adventure 放置クリッターアドベンチャー",
+      "date": "2025-09-07",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2952970",
+      "genres": [
+        "アドベンチャー",
+        "パズル",
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952970/f0d7ca3ec19f0f6face516d688062723a0267450/capsule_231x87_japanese.jpg?t=1793876900",
+      "title": "彼女のルール",
+      "date": "2025-09-07",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3947730",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3947730/98d91b31da5b0bcc0f1af4093d64e76eba4e68d6/capsule_231x87.jpg?t=1757224763",
+      "title": "日に当たって歩く",
+      "date": "2025-09-06",
+      "price": 300,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3684830",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3684830/4de52f146af6d561651475b535a11eab6df7b7db/capsule_231x87.jpg?t=1773864552",
+      "title": "Isekai Mystic World",
+      "date": "2025-09-06",
+      "price": 1600,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3548050",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548050/cb341d06f49b39430b74158ddbeb8c7188c3e7e1/capsule_231x87.jpg?t=1790436893",
+      "title": "The Lost Song",
+      "date": "2025-09-06",
+      "price": 395,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2494810",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494810/capsule_231x87.jpg?t=1786860236",
+      "title": "暗闇狩り場",
+      "date": "2025-09-06",
+      "price": 1500,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3945940",
+      "genres": [
+        "カジュアル",
+        "パズル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3945940/4a06a9ee2ba079e2c32338a9173d96513cacf153/capsule_231x87.jpg?t=1794429731",
+      "title": "101 Dogs Hidden in Las Vegas",
+      "date": "2025-09-05",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3930710",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3930710/e4af9310566a4b36ea4262575ba568966637f4e6/capsule_231x87.jpg?t=1757360796",
+      "title": "Penguino",
+      "date": "2025-09-05",
+      "price": 560,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3854410",
+      "genres": [
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3854410/e0f4dbedbe534b2d17c1c6d90a5bba109b170bac/capsule_231x87.jpg?t=1768336475",
+      "title": "ZahmahreL - Chapter 1",
+      "date": "2025-09-05",
+      "price": 599,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3829880",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3829880/9f9f9e73a74dd3934321a00020f8fe380ad23fc3/capsule_231x87.jpg?t=1776008749",
+      "title": "東方光像儀　～ Flickerframe Shutter Festival",
+      "date": "2025-09-05",
+      "price": 1700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3808080",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808080/0254d69c0ceb8a77dad6f7ff6d6b5baa31e2cddc/capsule_231x87.jpg?t=1757125815",
+      "title": "Dark SlayeR",
+      "date": "2025-09-05",
+      "price": 1700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3750460",
+      "genres": [
+        "アドベンチャー",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3750460/5b94659e9a58d3cb65892b4121aa779f9cf7478b/capsule_231x87.jpg?t=1757073552",
+      "title": "Lumber and Plunder",
+      "date": "2025-09-05",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3710340",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710340/797ae227dd5b68bdfa5184a3015272f0a99cc4f6/capsule_231x87_japanese.jpg?t=1766073076",
+      "title": "お花屋さんゆうかりん！!",
+      "date": "2025-09-05",
+      "price": 920,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3624920",
+      "genres": [
+        "RPG",
+        "シミュレーション",
+        "ストラテジー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3624920/924777c26b53a7cb441fc31f4adfe2be2dbba9ea/capsule_231x87.jpg?t=1757691526",
+      "title": "权臣",
+      "date": "2025-09-05",
+      "price": 700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3531980",
+      "genres": [
+        "アドベンチャー",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531980/80da639b6f95509738579546756491a85ad45d6b/capsule_231x87_japanese.jpg?t=1757131206",
+      "title": "オプスキュリテ・マジー ～ 女神の精霊石",
+      "date": "2025-09-05",
+      "price": 2970,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3420100",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3420100/02a3003249234adfa8d99dbaadbaf37cbfd12573/capsule_231x87.jpg?t=1791418070",
+      "title": "Bazar Simulator: The Wan Story",
+      "date": "2025-09-05",
+      "price": 1700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3387440",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3387440/900da68c4b3e75afd1e82aeccb86a02032935dc4/capsule_231x87.jpg?t=1758640234",
+      "title": "Psycho Dream 「サイコドリーム」",
+      "date": "2025-09-05",
+      "price": 990,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3342090",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342090/3453dbe991fe0bb4bd31aa470f351ef27ec1d4ed/capsule_231x87.jpg?t=1757290148",
+      "title": "Second Works",
+      "date": "2025-09-05",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3216500",
+      "genres": [
+        "アドベンチャー",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216500/6e91262e2911cc933ba653e994512225bbcf9fa3/capsule_231x87_japanese.jpg?t=1794554888",
+      "title": "終天教団",
+      "date": "2025-09-05",
+      "price": 6980,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3111010",
+      "genres": [
+        "RPG",
+        "ホラー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111010/e558452c3c1d818793a34daed0004b08a84a5cf0/capsule_231x87.jpg?t=1791713942",
+      "title": "水鬼",
+      "date": "2025-09-05",
+      "price": 990,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2635640",
+      "genres": [
+        "アクション",
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635640/capsule_231x87.jpg?t=1769190659",
+      "title": "Infestation: Origins",
+      "date": "2025-09-05",
+      "price": 920,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2101960",
+      "genres": [
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/de89981f2e25c881a638a46241a75031c9b4fa0c/capsule_231x87_alt_assets_5.jpg?t=1794824819",
+      "title": "Cronos: The New Dawn",
+      "date": "2025-09-05",
+      "price": 4074,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1342490",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/6b22efc1fa8eeeedf5f708946d06bf2e77a886c7/capsule_231x87.jpg?t=1779123309",
+      "title": "DAEMON X MACHINA TITANIC SCION",
+      "date": "2025-09-05",
+      "price": 3520,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3965340",
+      "genres": [
+        "アクション",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3965340/c1058b1f7094a2dcdacc658f868c344390aad559/capsule_231x87_japanese.jpg?t=1757022590",
+      "title": "TAMAGO",
+      "date": "2025-09-04",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3940990",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940990/6d1d55a258f9cb336c1c49293e1ad43197750543/capsule_231x87.jpg?t=1761223775",
+      "title": "SingFever - Your Sing Game",
+      "date": "2025-09-04",
+      "price": 4694,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3915140",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3915140/4ae02e7e48bd12cec68705bd0542d3e89d46a042/capsule_231x87.jpg?t=1760521339",
+      "title": "おにぎり屋さんシミュレーター",
+      "date": "2025-09-04",
+      "price": 980,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3906690",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3906690/78bd842d9c660dcaad6538c03453ed8860459164/capsule_231x87.jpg?t=1795194012",
+      "title": "Diamond Painting",
+      "date": "2025-09-04",
+      "price": 920,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3898290",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3898290/0f0bbbe31d48484695c6179104fe42c073b8f480/capsule_231x87.jpg?t=1792032839",
+      "title": "ザ・フェイム・ゲーム: ハリウッドへようこそ",
+      "date": "2025-09-04",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3864860",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3864860/2f4cc11b225f3490d63185929407c38a88363980/capsule_231x87.jpg?t=1792584304",
+      "title": "Escape from Spikes",
+      "date": "2025-09-04",
+      "price": 192,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3826560",
+      "genres": [
+        "シミュレーション",
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3826560/d5ca595b839af7b29847e8bbf8102e4fc4170cd6/capsule_231x87_japanese.jpg?t=1756997902",
+      "title": "迷商店街",
+      "date": "2025-09-04",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3807570",
+      "genres": [
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3807570/c6e95eaa87015b7b6670e2253947d4deac6e974d/capsule_231x87.jpg?t=1756989600",
+      "title": "Coin Pusher Reloaded",
+      "date": "2025-09-04",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3806460",
+      "genres": [
+        "スポーツ",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3806460/1ece5ab6cccae4d4cac98c0a626f85e63c8d015b/capsule_231x87.jpg?t=1781267074",
+      "title": "Stickman Beach Volleyball DELUXE",
+      "date": "2025-09-04",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3656420",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656420/c0cb2d1e49be2bfc6d5123652389a35a22c6669f/capsule_231x87.jpg?t=1779953184",
+      "title": "DETECTIVE - Scene Crime",
+      "date": "2025-09-04",
+      "price": 520,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3538500",
+      "genres": [
+        "シミュレーション",
+        "パズル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3538500/21d86d26dc8ba48b217aeb2743123b59ddb22c30/capsule_231x87.jpg?t=1772218347",
+      "title": "Etiquette Elegance",
+      "date": "2025-09-04",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3490890",
+      "genres": [
+        "RPG",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3490890/2f0170964e7c24545a2e28e99ee371cc9557c062/capsule_231x87_japanese.jpg?t=1794302705",
+      "title": "超絶美少女のRPG~ガチャとティーナとダンジョン~",
+      "date": "2025-09-04",
+      "price": 2746,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3472040",
+      "genres": [
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472040/356867a38f3bfef003b091766c4eebcf1f994df6/capsule_231x87.jpg?t=1786115051",
+      "title": "NBA 2K26",
+      "date": "2025-09-04",
+      "price": 9460,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3455870",
+      "genres": [
+        "ストラテジー",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455870/c74ec5effa8ad01ee61f59c9c52ecee7e8c857c2/capsule_231x87.jpg?t=1756996293",
+      "title": "Congruence",
+      "date": "2025-09-04",
+      "price": 235,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3439440",
+      "genres": [
+        "アドベンチャー",
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3439440/522c1d81717fa5ee0476851ab855866cdf02eee1/capsule_231x87.jpg?t=1795513306",
+      "title": "Hunted Within: The Walls",
+      "date": "2025-09-04",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3439030",
+      "genres": [
+        "RPG",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3439030/c02087e0edcf89821f3bfe41f25edc1d5edf23a7/capsule_231x87.jpg?t=1758950292",
+      "title": "脱校の覇王",
+      "date": "2025-09-04",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3419810",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419810/f6b6e5d96c29e792fae518b639d34fc504f9adcd/capsule_231x87.jpg?t=1774785820",
+      "title": "はじめるセカイの理想論 -goodbye world index",
+      "date": "2025-09-04",
+      "price": 4999,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3403890",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403890/ac5a1d14d6282027fb920678d24027cd253d4feb/capsule_231x87.jpg?t=1787162699",
+      "title": "Good For Nothing",
+      "date": "2025-09-04",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2865670",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865670/0f5ed5580f27e9b61e5fd9a274cf6827af88ba3b/capsule_231x87.jpg?t=1780225314",
+      "title": "JETRUNNER",
+      "date": "2025-09-04",
+      "price": 675,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2730810",
+      "genres": [
+        "スポーツ"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730810/dc14446b0ea133dfe5cfb1de4aadfb1a64dfb5e8/capsule_231x87_japanese.jpg?t=1783534122",
+      "title": "みんなのGOLF WORLD",
+      "date": "2025-09-04",
+      "price": 6930,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2063090",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063090/capsule_231x87.jpg?t=1791970353",
+      "title": "Tokyo Underground Killer",
+      "date": "2025-09-04",
+      "price": 1480,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2000780",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000780/d3cfc6f8b0c0c8a7becdeef3a9a9d8f041917178/capsule_231x87.jpg?t=1760702112",
+      "title": "モールメーダン",
+      "date": "2025-09-04",
+      "price": 1350,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1620730",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620730/98e4f03b30ee333cd17ae612beca44dc50cccb1b/capsule_231x87.jpg?t=1791467530",
+      "title": "Hell is Us",
+      "date": "2025-09-04",
+      "price": 1974,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1292460",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1292460/8a9cfd5c4ede8be12b82ce8e2960eee7698b3d86/capsule_231x87_alt_assets_0.jpg?t=1777471093",
+      "title": "Adventure of Samsara",
+      "date": "2025-09-04",
+      "price": 1035,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1030300",
+      "genres": [
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_231x87.jpg?t=1776125736",
+      "title": "Hollow Knight: Silksong",
+      "date": "2025-09-04",
+      "price": 2300,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3951430",
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951430/64bea2c9d80e86bb08bc84142c35ef9d21a25b05/capsule_231x87.jpg?t=1777203108",
+      "title": "エイリアン兄弟 2",
+      "date": "2025-09-03",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3929060",
+      "genres": [
+        "アクション",
+        "スポーツ",
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3929060/d09c8e4bd2f67c70761459978120ea4cc6e5a3fd/capsule_231x87_japanese.jpg?t=1778820771",
+      "title": "釣って！海つり",
+      "date": "2025-09-03",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3864360",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3864360/66c7b106460278a0d9c58cb7a3a69747f36899e2/capsule_231x87.jpg?t=1757152722",
+      "title": "魔物の荘園",
+      "date": "2025-09-03",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3738910",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3738910/fa7dd5fc1355399329508808a1da557c6ef26189/capsule_231x87.jpg?t=1791396826",
+      "title": "MODEL Debut3 #nicola/モデルデビュー3 ニコラ",
+      "date": "2025-09-03",
+      "price": 6908,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3722150",
+      "genres": [
+        "アクション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3722150/848d78ea4f8d9aa26084ff0253511b84d6c648aa/capsule_231x87.jpg?t=1756901311",
+      "title": "Overpowered 1 - Mars Infestation",
+      "date": "2025-09-03",
+      "price": 117,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3721660",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3721660/1d47d1a9d6ddab69fe104d89897c76758a0b3666/capsule_231x87.jpg?t=1765834392",
+      "title": "Cozy Crunch",
+      "date": "2025-09-03",
+      "price": 350,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3707370",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3707370/17641f75366567f8e045f10ec7822747d4e15d54/capsule_231x87_japanese.jpg?t=1780292640",
+      "title": "ラブ・スタートアゲイン",
+      "date": "2025-09-03",
+      "price": 1800,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3598580",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3598580/e2824ce8c0243a6ee0ed5b0110ffd8235c3c65e2/capsule_231x87.jpg?t=1756914338",
+      "title": "Viking Breaker",
+      "date": "2025-09-03",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3502910",
+      "genres": [
+        "アクション",
+        "シミュレーション",
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502910/98158f16b030ae43e68c91b6319b976eab830863/capsule_231x87_japanese.jpg?t=1760698624",
+      "title": "古城サンピネルの66の懺悔",
+      "date": "2025-09-03",
+      "price": 1430,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3135840",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3135840/d170bfab4cb7706b84b0cc8080df9bd0c12020d7/capsule_231x87.jpg?t=1793121592",
+      "title": "Hirogami (ひろがみ)",
+      "date": "2025-09-03",
+      "price": 2420,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2913180",
+      "genres": [
+        "アクション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2913180/capsule_231x87.jpg?t=1756940592",
+      "title": "CatPuncher",
+      "date": "2025-09-03",
+      "price": 580,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2820820",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820820/17f3fc2b7fc7b61b977b6ab625556f8ef0ac3973/capsule_231x87_japanese.jpg?t=1789633603",
+      "title": "巨人殺し: 冥界の怒涛",
+      "date": "2025-09-03",
+      "price": 1700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2698470",
+      "genres": [
+        "アドベンチャー",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2698470/capsule_231x87_japanese.jpg?t=1792120839",
+      "title": "けものティータイム",
+      "date": "2025-09-03",
+      "price": 1700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2436660",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436660/908c95d2ad0d1980020d86140291675f9ccaca53/capsule_231x87_japanese.jpg?t=1759487565",
+      "title": "Splatterbot",
+      "date": "2025-09-03",
+      "price": 1200,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2075660",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075660/26248e995db74f3f1e7e6490aa624fa0ee8c7def/capsule_231x87_japanese.jpg?t=1766371122",
+      "title": "邪悪な鳥シミュレーション",
+      "date": "2025-09-03",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3942530",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942530/937538ef7be00dd50666813fb85f5f6e47e56ab4/capsule_231x87.jpg?t=1757341025",
+      "title": "1Segundo",
+      "date": "2025-09-02",
+      "price": 235,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3936120",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3936120/7467880c9145be61206bbdce37677643fd1fb107/capsule_231x87.jpg?t=1756809804",
+      "title": "Puzzle Nature",
+      "date": "2025-09-02",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3935960",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935960/35a2538e03fd17473bc16078fc46e118f6da809a/capsule_231x87.jpg?t=1756859414",
+      "title": "All At Once",
+      "date": "2025-09-02",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3752220",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3752220/2ebd2c687dacfd2797c00a279192bde4860bd510/capsule_231x87.jpg?t=1790784713",
+      "title": "RiftGuard",
+      "date": "2025-09-02",
+      "price": 120,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3629050",
+      "genres": [
+        "スポーツ"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629050/3a8cd1b3cb704e4f71347521b12390fd1ee307bf/capsule_231x87.jpg?t=1757437927",
+      "title": "Punch to Glory",
+      "date": "2025-09-02",
+      "price": 160,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3577060",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577060/885c1d2a83a6634524b1f0324c9accd96f56d322/capsule_231x87.jpg?t=1756825045",
+      "title": "World War Legion",
+      "date": "2025-09-02",
+      "price": 0,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3351040",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351040/46c09afa05dc49a1253725eb94982b9621396e78/capsule_231x87.jpg?t=1756832544",
+      "title": "Happy Puppy",
+      "date": "2025-09-02",
+      "price": 470,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "3088670",
+      "genres": [
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088670/a7d43bc91993226e0502716f670ce3f4c10dd883/capsule_231x87.jpg?t=1791487007",
+      "title": "Fragile Reflection",
+      "date": "2025-09-02",
+      "price": 1300,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2927780",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927780/79fb0334b3ff6536ca5816ee47a84bd9bda4346e/capsule_231x87.jpg?t=1788984263",
+      "title": "Last Outpost",
+      "date": "2025-09-02",
+      "price": 1050,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2927000",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927000/b234d09b227a51a4180e738428713ac0d1f1ec31/capsule_231x87.jpg?t=1786213216",
+      "title": "CyberTaxi: Lunatic Nights",
+      "date": "2025-09-02",
+      "price": 1700,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2167530",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167530/4d4189d430c4bb511494045941eb35062411f98a/capsule_231x87.jpg?t=1756836007",
+      "title": "V's Rage",
+      "date": "2025-09-02",
+      "price": 411,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "1622630",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622630/89f60032e4ebe360689cb3a67bcc429599acb945/capsule_231x87.jpg?t=1756817903",
+      "title": "Otherskin",
+      "date": "2025-09-02",
+      "price": 3400,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "990380",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990380/7351895b7c93b920b0e2861634e659187c6e760f/capsule_231x87.jpg?t=1760540216",
+      "title": "METAL EDEN",
+      "date": "2025-09-02",
+      "price": 477,
       "checked": "2026-12-01"
     },
     {
