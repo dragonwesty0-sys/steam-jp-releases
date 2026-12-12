@@ -3,6 +3,18 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5578430",
+      "genres": [
+        "RPG",
+        "インディー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5578430/678f7972477c8c8e0a8f921338d108a2e9d4646b/capsule_231x87.jpg?t=1797074032",
+      "title": "Seedborne Chronicle",
+      "date": "2026-12-12",
+      "price": 1150,
+      "checked": "2026-12-12"
+    },
+    {
       "id": "5576470",
       "genres": [
         "ストラテジー",
@@ -16,9 +28,21 @@
       "checked": "2026-12-12"
     },
     {
+      "id": "5563190",
+      "genres": [
+        "アドベンチャー",
+        "シミュレーション",
+        "レース"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5563190/01a26465d0111f27d63ecd2303f5da51f75c37ad/capsule_231x87.jpg?t=1797075180",
+      "title": "Merry Mayhem",
+      "date": "2026-12-12",
+      "price": 1400,
+      "checked": "2026-12-12"
+    },
+    {
       "id": "5382880",
       "genres": [
-        "アクション",
         "RPG",
         "ストラテジー"
       ],
@@ -38,6 +62,18 @@
       "title": "Esports  Career Simulator 2027",
       "date": "2026-12-12",
       "price": 1260,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "4832340",
+      "genres": [
+        "アクション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4832340/4ac13eea32a1b355425d8e1ce630c7fc3a684a47/capsule_231x87.jpg?t=1797073839",
+      "title": "Batur",
+      "date": "2026-12-12",
+      "price": 0,
       "checked": "2026-12-12"
     },
     {
