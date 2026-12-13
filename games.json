@@ -3,6 +3,18 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5614790",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5614790/d36049738389aab814f560c349bfdc268b75b284/capsule_231x87.jpg?t=1797135908",
+      "title": "One Million Pounds of Snow",
+      "date": "2026-12-12",
+      "price": 280,
+      "checked": "2026-12-13"
+    },
+    {
       "id": "5587510",
       "genres": [
         "シミュレーション",
@@ -140,6 +152,17 @@
       "title": "Bonkaboo",
       "date": "2026-12-12",
       "price": 315,
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "5343420",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5343420/d85c93217b2f38462510e148566e2069468f7db3/capsule_231x87.jpg?t=1797140864",
+      "title": "Iron & Arrow",
+      "date": "2026-12-12",
+      "price": 1190,
       "checked": "2026-12-13"
     },
     {
@@ -394,7 +417,7 @@
       "genres": [
         "アクション"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5614760/8b7099e130c07960ce82c36d95efbaea22bdc024/capsule_231x87.jpg?t=1797060160",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5614760/8b7099e130c07960ce82c36d95efbaea22bdc024/capsule_231x87.jpg?t=1797136448",
       "title": "BONKABIND",
       "date": "2026-12-11",
       "price": 676,
@@ -749,7 +772,7 @@
         "RPG",
         "カジュアル"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5427600/c098ecc11fd24ba5ce1ae2bbaa2bcb1ee8e1454d/capsule_231x87.jpg?t=1797107392",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5427600/c098ecc11fd24ba5ce1ae2bbaa2bcb1ee8e1454d/capsule_231x87.jpg?t=1797138730",
       "title": "天平游戏2 Inner Scales 2",
       "date": "2026-12-11",
       "price": 977,
