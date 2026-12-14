@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "backfill_next_page": null,
   "games": [
     {
@@ -12,7 +12,7 @@
       "title": "Sort Them Flags",
       "date": "2026-12-14",
       "price": 430,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5651710",
@@ -25,7 +25,7 @@
       "title": "デシリオネア",
       "date": "2026-12-14",
       "price": 120,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5650640",
@@ -37,7 +37,7 @@
       "title": "Two Billion Chimneys",
       "date": "2026-12-14",
       "price": 504,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5646250",
@@ -48,7 +48,7 @@
       "title": "Little Meadow",
       "date": "2026-12-14",
       "price": 564,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5641770",
@@ -57,7 +57,7 @@
       "title": "アスカコネクト.",
       "date": "2026-12-14",
       "price": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5633640",
@@ -69,7 +69,7 @@
       "title": "決断者",
       "date": "2026-12-14",
       "price": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5622900",
@@ -81,7 +81,27 @@
       "title": "Protect Your Postcode \"Rockmen From Mars\"",
       "date": "2026-12-14",
       "price": 1035,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5622300",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622300/2cc2c06092a05d54c81a081fd076b8746a54d8c3/capsule_231x87.jpg?t=1797261765",
+      "title": "Smash the Walls",
+      "date": "2026-12-14",
+      "price": 476,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5581890",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581890/7b19d1fa409c6df9f39e38df12bc749276f52163/capsule_231x87.jpg?t=1797261120",
+      "title": "Warelings",
+      "date": "2026-12-14",
+      "price": 705,
+      "checked": "2026-12-15"
     },
     {
       "id": "5568820",
@@ -94,7 +114,66 @@
       "title": "MineSweeper::HardMode",
       "date": "2026-12-14",
       "price": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5563270",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563270/e2b42073cf861bed011cc6289bed8e2dc6adf0f7/capsule_231x87.jpg?t=1797259509",
+      "title": "Fire Up the Stadium",
+      "date": "2026-12-14",
+      "price": 549,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5523770",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523770/0c7ef24f04523797af9bbae3166cfbbd42d20ad5/capsule_231x87.jpg?t=1797258076",
+      "title": "Fluid: Dual N-Back",
+      "date": "2026-12-14",
+      "price": 689,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5503230",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503230/0d651a2b7e93180f165ff72037afd427a92cb36c/capsule_231x87.jpg?t=1797260407",
+      "title": "We need more boiler",
+      "date": "2026-12-14",
+      "price": 705,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5499680",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499680/fb55540f5fe157fea9c776475be15b7e82185a02/capsule_231x87.jpg?t=1797256719",
+      "title": "Beer Thirty",
+      "date": "2026-12-14",
+      "price": 1050,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5497770",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497770/f868c20f4d99394c6dcb70ad4926835585f01135/capsule_231x87.jpg?t=1797261749",
+      "title": "Slimetopia",
+      "date": "2026-12-14",
+      "price": 796,
+      "checked": "2026-12-15"
     },
     {
       "id": "5457060",
@@ -106,7 +185,19 @@
       "title": "将棋２",
       "date": "2026-12-14",
       "price": 588,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "5375740",
+      "genres": [
+        "アクション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375740/4244e75a2c0d8018582c1391ad2a42ca842c493b/capsule_231x87.jpg?t=1797260052",
+      "title": "MOTHERSHIP: The Last Stand",
+      "date": "2026-12-14",
+      "price": 1360,
+      "checked": "2026-12-15"
     },
     {
       "id": "5375270",
@@ -118,7 +209,7 @@
       "title": "BIGGER BEASTS!",
       "date": "2026-12-14",
       "price": 810,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5372120",
@@ -129,7 +220,7 @@
       "title": "Photoncytosis",
       "date": "2026-12-14",
       "price": 280,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5307120",
@@ -137,11 +228,11 @@
         "シミュレーション",
         "カジュアル"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307120/a4fd3666c272990dd541973cdac38c81f2b62feb/capsule_231x87.jpg?t=1797254203",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307120/a4fd3666c272990dd541973cdac38c81f2b62feb/capsule_231x87.jpg?t=1797259304",
       "title": "A Place for Hue",
       "date": "2026-12-14",
       "price": 760,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5253880",
@@ -150,7 +241,7 @@
       "title": "NOEMA",
       "date": "2026-12-14",
       "price": 416,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5108090",
@@ -158,11 +249,11 @@
         "アドベンチャー",
         "ホラー"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108090/1d34646a8c2ccd4e00fbabe8c986eb2373c37d6e/capsule_231x87.jpg?t=1797249052",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108090/66470cbf0cd2d0cc843c96803162ab240ea089be/capsule_231x87.jpg?t=1797261332",
       "title": "コシウォン：3cmの隙間",
       "date": "2026-12-14",
       "price": 423,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4933740",
@@ -173,7 +264,7 @@
       "title": "榜一模拟器",
       "date": "2026-12-14",
       "price": 805,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4699370",
@@ -185,7 +276,7 @@
       "title": "Crown Tactics",
       "date": "2026-12-14",
       "price": 752,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4682090",
@@ -193,11 +284,33 @@
         "RPG",
         "ストラテジー"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682090/f66c0089ee4d2ceeac3359c57ee9272e7bb0ca84/capsule_231x87.jpg?t=1797254413",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682090/f66c0089ee4d2ceeac3359c57ee9272e7bb0ca84/capsule_231x87.jpg?t=1797260305",
       "title": "Waywardens",
       "date": "2026-12-14",
       "price": 1062,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "4609270",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609270/e277af89e2e5fa31c974873449a3056f09c59a48/capsule_231x87_japanese.jpg?t=1797256136",
+      "title": "鋼鉄の怒涛",
+      "date": "2026-12-14",
+      "price": 504,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "4551060",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551060/3b0027c48d2e43309ea14530feb1bbf99484465f/capsule_231x87.jpg?t=1797261266",
+      "title": "Salt and Soil: A Frontier Family Sim",
+      "date": "2026-12-14",
+      "price": 1890,
+      "checked": "2026-12-15"
     },
     {
       "id": "4447620",
@@ -209,16 +322,52 @@
       "title": "Get to Work, Gnomes! Christmas Factory",
       "date": "2026-12-14",
       "price": 560,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "4065740",
+      "genres": [
+        "シミュレーション",
+        "レース"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065740/7265bbd0f383abf75de3f2b6921f19e29cd13eee/capsule_231x87.jpg?t=1797257429",
+      "title": "Express Rider Simulator",
+      "date": "2026-12-14",
+      "price": 862,
+      "checked": "2026-12-15"
     },
     {
       "id": "3946330",
       "genres": [],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946330/0fab4611d731fecc8f3c19d3c1c82ef2257a12d2/capsule_231x87_japanese.jpg?t=1797241732",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946330/0fab4611d731fecc8f3c19d3c1c82ef2257a12d2/capsule_231x87_japanese.jpg?t=1797255509",
       "title": "ワンダースナップ",
       "date": "2026-12-14",
       "price": 700,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "3888530",
+      "genres": [
+        "ストラテジー",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888530/127e3eb89781fa120b428a9062405b5f9e5c1344/capsule_231x87.jpg?t=1797255365",
+      "title": "Crystal Adventures: The Ascent",
+      "date": "2026-12-14",
+      "price": 448,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "3794700",
+      "genres": [
+        "アドベンチャー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/de391f62dad652ac3f7ffdd1dc33680e4a7b95cc/capsule_231x87_japanese.jpg?t=1797260424",
+      "title": "さとり中二病相談室 -第二現実の翻訳者-",
+      "date": "2026-12-14",
+      "price": 1584,
+      "checked": "2026-12-15"
     },
     {
       "id": "5625580",
@@ -242,7 +391,7 @@
       "title": "Clash of Cogs",
       "date": "2026-12-13",
       "price": 800,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5607470",
@@ -253,7 +402,7 @@
       "title": "My Summer, Your Silence",
       "date": "2026-12-13",
       "price": 560,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5602330",
@@ -287,7 +436,7 @@
       "title": "Desktop Fantasy Packs: Idle Auto Battler",
       "date": "2026-12-13",
       "price": 548,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5544070",
@@ -307,7 +456,7 @@
       "title": "The Compliant",
       "date": "2026-12-13",
       "price": 1190,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5441010",
@@ -318,7 +467,7 @@
       "title": "屍姫狂潮",
       "date": "2026-12-13",
       "price": 2040,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5411020",
@@ -327,7 +476,7 @@
       "title": "Neonovista",
       "date": "2026-12-13",
       "price": 920,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5339480",
@@ -350,7 +499,7 @@
       "title": "HYPERINFLATION",
       "date": "2026-12-13",
       "price": 920,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5193510",
@@ -373,7 +522,7 @@
       "title": "Paceweaver",
       "date": "2026-12-13",
       "price": 1400,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5135660",
@@ -385,7 +534,7 @@
       "title": "Spear Dive",
       "date": "2026-12-13",
       "price": 960,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "5093380",
@@ -397,7 +546,7 @@
       "title": "Zombie Car: Kaiju Killer",
       "date": "2026-12-13",
       "price": 277,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4999380",
@@ -408,7 +557,7 @@
       "title": "Haunted! But Sorted.",
       "date": "2026-12-13",
       "price": 1890,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4997090",
@@ -419,7 +568,7 @@
       "title": "KEMONO SCHOOL DAYS",
       "date": "2026-12-13",
       "price": 448,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4969780",
@@ -431,7 +580,7 @@
       "title": "Sort The Lot",
       "date": "2026-12-13",
       "price": 718,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4907220",
@@ -456,7 +605,7 @@
       "title": "哐哐开宝箱",
       "date": "2026-12-13",
       "price": 564,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "4412620",
@@ -467,7 +616,7 @@
       "title": "日本一周漢字の旅",
       "date": "2026-12-13",
       "price": 640,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "3965940",
@@ -478,7 +627,7 @@
       "title": "Gunfetti",
       "date": "2026-12-13",
       "price": 599,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "3670480",
@@ -490,7 +639,7 @@
       "title": "異常マニュアル：水族館怪談",
       "date": "2026-12-13",
       "price": 1215,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "3633500",
@@ -502,7 +651,7 @@
       "title": "Mystic Cleaver",
       "date": "2026-12-13",
       "price": 225,
-      "checked": "2026-12-14"
+      "checked": "2026-12-15"
     },
     {
       "id": "2947710",
@@ -60901,18 +61050,6 @@
       "checked": "2026-11-27"
     },
     {
-      "id": "3794700",
-      "genres": [
-        "アドベンチャー",
-        "インディー"
-      ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3794700/de391f62dad652ac3f7ffdd1dc33680e4a7b95cc/capsule_231x87_japanese.jpg?t=1794387853",
-      "title": "さとり中二病相談室 -第二現実の翻訳者-",
-      "date": "2026-10-09",
-      "price": 1980,
-      "checked": "2026-11-27"
-    },
-    {
       "id": "3358360",
       "genres": [
         "シミュレーション"
@@ -92634,18 +92771,6 @@
       "title": "Edge of Destruction",
       "date": "2026-07-29",
       "price": 580,
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "4065740",
-      "genres": [
-        "シミュレーション",
-        "レース"
-      ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4065740/7265bbd0f383abf75de3f2b6921f19e29cd13eee/capsule_231x87.jpg?t=1785330440",
-      "title": "Express Rider Simulator",
-      "date": "2026-07-29",
-      "price": 1150,
       "checked": "2026-11-28"
     },
     {
