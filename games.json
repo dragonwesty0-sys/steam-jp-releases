@@ -3,6 +3,29 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5762140",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5762140/aebcdb08f307fba53fa3b4bc8de539938935405e/capsule_231x87.jpg?t=1797409402",
+      "title": "Geargrave Probably Salvaged",
+      "date": "2026-12-16",
+      "price": 2100,
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "5627550",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5627550/53bc6c4c9a2d986aca69b9e838f68a7c9de60693/capsule_231x87_japanese.jpg?t=1797410345",
+      "title": "試練と願いの塔",
+      "date": "2026-12-16",
+      "price": 400,
+      "checked": "2026-12-16"
+    },
+    {
       "id": "5715010",
       "genres": [
         "カジュアル"
@@ -383,6 +406,18 @@
       "checked": "2026-12-16"
     },
     {
+      "id": "5464230",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5464230/00a2ba866c865348db0e2780e30347012bed805f/capsule_231x87.jpg?t=1797409544",
+      "title": "Doomsday: M.A.D.",
+      "date": "2026-12-15",
+      "price": 2100,
+      "checked": "2026-12-16"
+    },
+    {
       "id": "5463350",
       "genres": [
         "シミュレーション",
@@ -583,7 +618,7 @@
       "genres": [
         "ストラテジー"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5145520/31582f4fe4294f901302d9bed8c72859824631cd/capsule_231x87.jpg?t=1797355757",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5145520/71a9fbffbaaf928f2cc0b47a9e46537ce5de091d/capsule_231x87_alt_assets_0.jpg?t=1797355757",
       "title": "Chess: Apex",
       "date": "2026-12-15",
       "price": 1387,
