@@ -3,6 +3,28 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5780290",
+      "genres": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5780290/c2b5ad8d34c101a79b0e5836a0ed5df8a07034b9/capsule_231x87.jpg?t=1797599021",
+      "title": "Spin & Dungeon: Reelbound",
+      "date": "2026-12-18",
+      "price": 837,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "5709890",
+      "genres": [
+        "シミュレーション",
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5709890/4dabc2b0f8dda4e28533dfb38fa1a98416951ce6/capsule_231x87.jpg?t=1797598915",
+      "title": "Gamble Taker",
+      "date": "2026-12-18",
+      "price": 576,
+      "checked": "2026-12-18"
+    },
+    {
       "id": "5672120",
       "genres": [
         "アドベンチャー"
@@ -28,6 +50,18 @@
       "checked": "2026-12-18"
     },
     {
+      "id": "5670190",
+      "genres": [
+        "アクション",
+        "レース"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5670190/8358c8f346955099de318cea5060b9ffafbf28dc/capsule_231x87.jpg?t=1797597331",
+      "title": "Hatchback Havoc",
+      "date": "2026-12-18",
+      "price": 280,
+      "checked": "2026-12-18"
+    },
+    {
       "id": "5668740",
       "genres": [
         "ストラテジー"
@@ -44,7 +78,7 @@
         "アクション",
         "カジュアル"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5667790/095057e283c4fc38eda6c7a79d3627ebb3c96b0a/capsule_231x87.jpg?t=1797595962",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5667790/095057e283c4fc38eda6c7a79d3627ebb3c96b0a/capsule_231x87.jpg?t=1797598826",
       "title": "Last Bus: Run Home",
       "date": "2026-12-18",
       "price": 448,
@@ -60,6 +94,17 @@
       "title": "Detrita Armada",
       "date": "2026-12-18",
       "price": 564,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "5666200",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5666200/6550134160e838acb80d3329c2093c8e513554d7/capsule_231x87.jpg?t=1797598291",
+      "title": "Hybrid Harvest",
+      "date": "2026-12-18",
+      "price": 1380,
       "checked": "2026-12-18"
     },
     {
@@ -147,10 +192,33 @@
         "アクション",
         "シミュレーション"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5582040/a24bea047bb190ae68dbb165feb7baf9c7787c89/capsule_231x87.jpg?t=1797587637",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5582040/a24bea047bb190ae68dbb165feb7baf9c7787c89/capsule_231x87.jpg?t=1797599497",
       "title": "FPV Teams",
       "date": "2026-12-18",
-      "price": 1400,
+      "price": 1600,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "5528810",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5528810/027b7d0af331cf5c259f0c3d72180f60a3fe1b12/capsule_231x87.jpg?t=1797598519",
+      "title": "Emoji Battlefield - Island Warfare",
+      "date": "2026-12-18",
+      "price": 528,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "5518770",
+      "genres": [
+        "RPG",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5518770/c31ee8cdac8a4d7d73c3233d5585489aefeb634d/capsule_231x87.jpg?t=1797597092",
+      "title": "Souls of Avelor",
+      "date": "2026-12-18",
+      "price": 0,
       "checked": "2026-12-18"
     },
     {
@@ -188,6 +256,18 @@
       "checked": "2026-12-18"
     },
     {
+      "id": "5431050",
+      "genres": [
+        "アクション",
+        "パズル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5431050/4ae6c1aac42fed6c9baed47bcc8de003b8ed71af/capsule_231x87.jpg?t=1797597713",
+      "title": "Chain Detonator",
+      "date": "2026-12-18",
+      "price": 632,
+      "checked": "2026-12-18"
+    },
+    {
       "id": "5421860",
       "genres": [
         "カジュアル"
@@ -222,15 +302,40 @@
       "checked": "2026-12-18"
     },
     {
+      "id": "5156730",
+      "genres": [
+        "シミュレーション",
+        "カジュアル",
+        "インディー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5156730/0df1e02cee8ba157b4230f75230bb37ccf921308/capsule_231x87.jpg?t=1797596659",
+      "title": "Tidy Up Together: Banknotes",
+      "date": "2026-12-18",
+      "price": 634,
+      "checked": "2026-12-18"
+    },
+    {
       "id": "5085940",
       "genres": [
         "ストラテジー",
         "カジュアル"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5085940/e683b19c493b5e846a0d9b8d02ce1c6190e25fa9/capsule_231x87.jpg?t=1797582008",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5085940/e683b19c493b5e846a0d9b8d02ce1c6190e25fa9/capsule_231x87.jpg?t=1797599169",
       "title": "Blood, Paws & Spears",
       "date": "2026-12-18",
       "price": 701,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "5053190",
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5053190/3b43726cea8c95c6340f39a4225e9c6be942085e/capsule_231x87.jpg?t=1797600261",
+      "title": "Warpscape",
+      "date": "2026-12-18",
+      "price": 0,
       "checked": "2026-12-18"
     },
     {
@@ -335,6 +440,15 @@
       "title": "Nisa",
       "date": "2026-12-18",
       "price": 530,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "3065180",
+      "genres": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065180/ece3769ec7285c1fe152dc9bb5cf6b8b7a8017f1/capsule_231x87.jpg?t=1797599255",
+      "title": "Dolls: The Hunt",
+      "date": "2026-12-18",
+      "price": 663,
       "checked": "2026-12-18"
     },
     {
@@ -102519,15 +102633,6 @@
       "title": "Fixer Undercover",
       "date": "2026-07-16",
       "price": 1906,
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "3065180",
-      "genres": [],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065180/ece3769ec7285c1fe152dc9bb5cf6b8b7a8017f1/capsule_231x87.jpg?t=1789935658",
-      "title": "Dolls: The Hunt",
-      "date": "2026-07-16",
-      "price": 1105,
       "checked": "2026-11-28"
     },
     {
