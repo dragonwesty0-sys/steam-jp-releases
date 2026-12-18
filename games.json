@@ -3,6 +3,20 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5671030",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー",
+        "スポーツ",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5671030/ff4ea4fbe0641685c17239683040c67c8656bf9b/capsule_231x87.jpg?t=1797585692",
+      "title": "Baseball Story",
+      "date": "2026-12-18",
+      "price": 1700,
+      "checked": "2026-12-18"
+    },
+    {
       "id": "5668740",
       "genres": [
         "ストラテジー"
@@ -156,10 +170,21 @@
         "アクション",
         "RPG"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4661960/3fb42a061744e7d2846ae358f8e7018d61443c44/capsule_231x87.jpg?t=1797582971",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4661960/3fb42a061744e7d2846ae358f8e7018d61443c44/capsule_231x87.jpg?t=1797586047",
       "title": "Escape to Ariah",
       "date": "2026-12-18",
       "price": 788,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "4388120",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4388120/deef4109103b08fe87362b9c691eb14276caeeb1/capsule_231x87_japanese.jpg?t=1797584499",
+      "title": "不可抗力",
+      "date": "2026-12-18",
+      "price": 3060,
       "checked": "2026-12-18"
     },
     {
@@ -171,6 +196,18 @@
       "title": "El Gato Que Corre",
       "date": "2026-12-18",
       "price": 0,
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "4228840",
+      "genres": [
+        "シミュレーション",
+        "インディー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4228840/741e50e4f7274eef08a4a80c952bc1d38d79285f/capsule_231x87_japanese.jpg?t=1797584507",
+      "title": "Gaksu：木版画づくり",
+      "date": "2026-12-18",
+      "price": 755,
       "checked": "2026-12-18"
     },
     {
