@@ -3,6 +3,29 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5665600",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5665600/88cbab03dacf31a9aee81f94c4b5816a0369cc82/capsule_231x87.jpg?t=1797674472",
+      "title": "The Severed",
+      "date": "2026-12-19",
+      "price": 280,
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "5636340",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5636340/3c3c8ee519e39ee611f322237d1b52fd07fdb201/capsule_231x87.jpg?t=1797673724",
+      "title": "Life Ruckus",
+      "date": "2026-12-19",
+      "price": 432,
+      "checked": "2026-12-19"
+    },
+    {
       "id": "5561930",
       "genres": [
         "ストラテジー"
@@ -742,7 +765,7 @@
         "アクション",
         "RPG"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5288270/38d5cfd08745b769f3ecef1187df2ed3e884008d/capsule_231x87.jpg?t=1797609497",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5288270/38d5cfd08745b769f3ecef1187df2ed3e884008d/capsule_231x87.jpg?t=1797672444",
       "title": "Mightmancer",
       "date": "2026-12-18",
       "price": 2082,
