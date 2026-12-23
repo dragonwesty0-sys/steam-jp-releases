@@ -3,6 +3,18 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5765340",
+      "genres": [
+        "アドベンチャー",
+        "ホラー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5765340/f84d05d76cebe3f366bcb1cfb44f6e5a9d9b77e7/capsule_231x87.jpg?t=1797990039",
+      "title": "Krampus: A Christmas Horror",
+      "date": "2026-12-22",
+      "price": 1120,
+      "checked": "2026-12-23"
+    },
+    {
       "id": "5756640",
       "genres": [
         "アクション",
@@ -36,6 +48,18 @@
       "title": "Foxfire Shrine Panic",
       "date": "2026-12-22",
       "price": 886,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "5687430",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5687430/7d8b61ae6ab6f91fc10013370ac0489e27459226/capsule_231x87_japanese.jpg?t=1797976357",
+      "title": "Under The Cap アンダー・ザ・キャップ",
+      "date": "2026-12-22",
+      "price": 876,
       "checked": "2026-12-23"
     },
     {
@@ -359,7 +383,7 @@
       "genres": [
         "ホラー"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5173990/45c24882f5c0187d53f5b225032a17bbc852c395/capsule_231x87.jpg?t=1797969174",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5173990/45c24882f5c0187d53f5b225032a17bbc852c395/capsule_231x87.jpg?t=1797976580",
       "title": "NÖBET",
       "date": "2026-12-22",
       "price": 886,
@@ -374,6 +398,27 @@
       "title": "世界との出会い：AIRA",
       "date": "2026-12-22",
       "price": 1035,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "5124360",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5124360/95d8a58f0ad95fabf416ea78b016c4623bdf73cb/capsule_231x87.jpg?t=1797976640",
+      "title": "AlchemyMax",
+      "date": "2026-12-22",
+      "price": 705,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "5099520",
+      "genres": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099520/3f2dfc78b515b99d909f6c212963fbd9048ceb96/capsule_231x87_japanese.jpg?t=1797985128",
+      "title": "タスクバー＆ドラゴンズ",
+      "date": "2026-12-22",
+      "price": 0,
       "checked": "2026-12-23"
     },
     {
@@ -412,6 +457,17 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "4953020",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4953020/8292d03d533973bde6b479705e9ff47d78a0c132/capsule_231x87.jpg?t=1797980614",
+      "title": "Oniro",
+      "date": "2026-12-22",
+      "price": 1190,
+      "checked": "2026-12-23"
+    },
+    {
       "id": "4919750",
       "genres": [
         "ストラテジー"
@@ -446,6 +502,28 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "4128730",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4128730/53570bc2cf6514c6d1002e9b329bf989d03491f2/capsule_231x87.jpg?t=1797989993",
+      "title": "无尽勇者冒险",
+      "date": "2026-12-22",
+      "price": 406,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "3928370",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3928370/1f01b5322ef5d49be565d95897020514d11f6e0e/capsule_231x87.jpg?t=1797980415",
+      "title": "Aquaidle",
+      "date": "2026-12-22",
+      "price": 477,
+      "checked": "2026-12-23"
+    },
+    {
       "id": "3861270",
       "genres": [
         "シミュレーション",
@@ -467,6 +545,15 @@
       "title": "DeckTerra",
       "date": "2026-12-22",
       "price": 2520,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "2377480",
+      "genres": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2377480/42d2bffe0f3b6e9f9003205bc040a733d40d7276/capsule_231x87.jpg?t=1797983177",
+      "title": "The Suds",
+      "date": "2026-12-22",
+      "price": 117,
       "checked": "2026-12-23"
     },
     {
@@ -137149,15 +137236,6 @@
       "title": "Nova Roma ノヴァ・ローマ",
       "date": "2026-03-26",
       "price": 1937,
-      "checked": "2026-11-29"
-    },
-    {
-      "id": "2377480",
-      "genres": [],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2377480/42d2bffe0f3b6e9f9003205bc040a733d40d7276/capsule_231x87.jpg?t=1795346113",
-      "title": "Suds",
-      "date": "2026-03-26",
-      "price": 470,
       "checked": "2026-11-29"
     },
     {
