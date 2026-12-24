@@ -3,6 +3,19 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5797700",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/3375d64af3341f54a251f92110cfe1b634872c20/capsule_231x87.jpg?t=1798126260",
+      "title": "Sigil Wright",
+      "date": "2026-12-24",
+      "price": 0,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5795450",
       "genres": [
         "アクション"
@@ -27,6 +40,18 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5768600",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768600/e525d8de8f08c17656f7912fefb8c18597a77829/capsule_231x87.jpg?t=1798139744",
+      "title": "The Blackiron Tithe",
+      "date": "2026-12-24",
+      "price": 738,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5767170",
       "genres": [
         "カジュアル",
@@ -48,6 +73,17 @@
       "title": "履歴書書き山雛!!",
       "date": "2026-12-24",
       "price": 630,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5765180",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765180/3f5f3792d3c5855e625efb64867f011719c4626c/capsule_231x87.jpg?t=1798143334",
+      "title": "The Ancients",
+      "date": "2026-12-24",
+      "price": 599,
       "checked": "2026-12-25"
     },
     {
@@ -94,10 +130,21 @@
         "カジュアル",
         "パズル"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740470/3f2526401e2c9f1a30d825defcb6df48101f767f/capsule_231x87.jpg?t=1798109024",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740470/3f2526401e2c9f1a30d825defcb6df48101f767f/capsule_231x87.jpg?t=1798139588",
       "title": "MineAxis",
       "date": "2026-12-24",
       "price": 0,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5737280",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737280/5719d7fb4ae66ff5978bcb800305ecb97c1ff206/capsule_231x87.jpg?t=1798128734",
+      "title": "IMMORTAL WARRIOR",
+      "date": "2026-12-24",
+      "price": 1250,
       "checked": "2026-12-25"
     },
     {
@@ -185,6 +232,18 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5685340",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/cca680c9822dfc848b64c6d1f612a266cec9e254/capsule_231x87.jpg?t=1798131479",
+      "title": "CVLS: Cosmic Vessel Launch Simulator",
+      "date": "2026-12-24",
+      "price": 2380,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5677620",
       "genres": [
         "シミュレーション",
@@ -239,6 +298,31 @@
       "title": "Summit's Wrong",
       "date": "2026-12-24",
       "price": 572,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5670360",
+      "genres": [
+        "シミュレーション",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/44d1115c6387e8b505850aeb90a0dfc4f2ba1ad7/capsule_231x87_alt_assets_0.jpg?t=1798144624",
+      "title": "Dominoes at Home",
+      "date": "2026-12-24",
+      "price": 309,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5669440",
+      "genres": [
+        "カジュアル",
+        "パズル",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669440/ef70ed8b17a57927f6feb16e5d079d1626eee451/capsule_231x87.jpg?t=1798127409",
+      "title": "Antwork",
+      "date": "2026-12-24",
+      "price": 224,
       "checked": "2026-12-25"
     },
     {
@@ -301,7 +385,7 @@
         "ストラテジー",
         "カジュアル"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625120/bac0dcc78922c63ddacb695e64ad311a7065bb05/capsule_231x87.jpg?t=1798123972",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625120/bac0dcc78922c63ddacb695e64ad311a7065bb05/capsule_231x87.jpg?t=1798145681",
       "title": "Incremental Defense",
       "date": "2026-12-24",
       "price": 280,
@@ -343,6 +427,31 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5562400",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG",
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562400/d64692898ba9880e8914048fd0f54cad3478c4f0/capsule_231x87.jpg?t=1798131743",
+      "title": "SCRAPSODY",
+      "date": "2026-12-24",
+      "price": 633,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5556530",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556530/bb3b07a56f6b98c1e3f4804d41073d0402b2ece9/capsule_231x87.jpg?t=1798142482",
+      "title": "Please Remain Calm",
+      "date": "2026-12-24",
+      "price": 690,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5539230",
       "genres": [
         "シミュレーション",
@@ -363,7 +472,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509360/fdccc2d0f74ef0bfc5ad9ee66098fa06ea96e010/capsule_231x87.jpg?t=1798110530",
       "title": "BTR Eclipse",
       "date": "2026-12-24",
-      "price": 788,
+      "price": null,
       "checked": "2026-12-25"
     },
     {
@@ -413,6 +522,41 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5380250",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380250/c73a1894550716e76b1113b8fed55f5e84ca2692/capsule_231x87.jpg?t=1798145239",
+      "title": "ミルクカエル、もう一度愛して",
+      "date": "2026-12-24",
+      "price": 1159,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5194380",
+      "genres": [
+        "RPG",
+        "ストラテジー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194380/2bad1165f538944a77a573282b30c9cddfd33282/capsule_231x87.jpg?t=1798131386",
+      "title": "FLATBED",
+      "date": "2026-12-24",
+      "price": 0,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5148590",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148590/e06f3999ea7ab3d87f3de4ef45b344cc9d01306e/capsule_231x87.jpg?t=1798128024",
+      "title": "PHILSEQUE DIVISION",
+      "date": "2026-12-24",
+      "price": 905,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5137000",
       "genres": [
         "カジュアル"
@@ -421,6 +565,17 @@
       "title": "Tidy & Bright: Together at the Christmas Market",
       "date": "2026-12-24",
       "price": 599,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5110200",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/1b68ea89ed4e5e083ca3aa012b08da21ec0b709c/capsule_231x87.jpg?t=1798134933",
+      "title": "La Bidouillerie",
+      "date": "2026-12-24",
+      "price": 1785,
       "checked": "2026-12-25"
     },
     {
@@ -491,6 +646,18 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "4843520",
+      "genres": [
+        "アドベンチャー",
+        "インディー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843520/48e290868a383c3b7779364c2854dfd99a75264d/capsule_231x87.jpg?t=1798126210",
+      "title": "근손실 올까 봐 파멸엔딩은 거절합니다",
+      "date": "2026-12-24",
+      "price": 1120,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "4730480",
       "genres": [
         "パズル"
@@ -499,6 +666,17 @@
       "title": "Deep Focus",
       "date": "2026-12-24",
       "price": 2252,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "4730460",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730460/7176dd5b54fd95ccae90fc461b915a5f5095748c/capsule_231x87.jpg?t=1798131255",
+      "title": "永遠の借金：卵を孵して撃て",
+      "date": "2026-12-24",
+      "price": 937,
       "checked": "2026-12-25"
     },
     {
@@ -519,6 +697,17 @@
       "title": "EGGREGIOUS",
       "date": "2026-12-24",
       "price": 423,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "3830030",
+      "genres": [
+        "レース"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/7d0565f18d5a3e2c44573dd729cb9641c71f8574/capsule_231x87.jpg?t=1798138881",
+      "title": "Rollout Rally",
+      "date": "2026-12-24",
+      "price": 1120,
       "checked": "2026-12-25"
     },
     {
@@ -550,6 +739,17 @@
       "title": "SHOJING ショウジング",
       "date": "2026-12-24",
       "price": 500,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "3143130",
+      "genres": [
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143130/ec08baf78809a289522676b8ad6963d6e395b2a3/capsule_231x87.jpg?t=1798136937",
+      "title": "Lowlands Conquest",
+      "date": "2026-12-24",
+      "price": 493,
       "checked": "2026-12-25"
     },
     {
@@ -29611,17 +29811,6 @@
       "title": "夜班护士模拟器",
       "date": "2026-11-20",
       "price": 1260,
-      "checked": "2026-11-26"
-    },
-    {
-      "id": "3143130",
-      "genres": [
-        "ストラテジー"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143130/ec08baf78809a289522676b8ad6963d6e395b2a3/capsule_231x87.jpg?t=1795198838",
-      "title": "Lowlands Conquest",
-      "date": "2026-11-20",
-      "price": 493,
       "checked": "2026-11-26"
     },
     {
