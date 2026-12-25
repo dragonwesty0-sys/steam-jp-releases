@@ -3,6 +3,15 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5805040",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805040/e829199feadf39fc0cbe8a7d5ec979553614ccee/capsule_231x87.jpg?t=1798146008",
+      "title": "NOT THIS TIME: Horde Survivors",
+      "date": "2026-12-24",
+      "price": 474,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5797700",
       "genres": [
         "シミュレーション",
@@ -37,6 +46,17 @@
       "title": "山河治略",
       "date": "2026-12-24",
       "price": 1125,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5771780",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771780/f88e5a1c8b8877784ecae574c2472ae04a028203/capsule_231x87.jpg?t=1798151514",
+      "title": "Santa's Plush Sorter",
+      "date": "2026-12-24",
+      "price": 920,
       "checked": "2026-12-25"
     },
     {
@@ -232,6 +252,18 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5686850",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686850/2cf31ded39db095d1f9dfe9a5d7cd2264a1cbe7f/capsule_231x87.jpg?t=1798149968",
+      "title": "Mugen",
+      "date": "2026-12-24",
+      "price": 1500,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5685340",
       "genres": [
         "シミュレーション",
@@ -290,6 +322,17 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5673340",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673340/02b1ed7d0b0cbd0b30c70330a138539e2b5c36a5/capsule_231x87_japanese.jpg?t=1798150198",
+      "title": "Charlotte Dream",
+      "date": "2026-12-24",
+      "price": 640,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5672650",
       "genres": [
         "アドベンチャー"
@@ -306,7 +349,7 @@
         "シミュレーション",
         "パズル"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/44d1115c6387e8b505850aeb90a0dfc4f2ba1ad7/capsule_231x87_alt_assets_0.jpg?t=1798144624",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/44d1115c6387e8b505850aeb90a0dfc4f2ba1ad7/capsule_231x87_alt_assets_0.jpg?t=1798158029",
       "title": "Dominoes at Home",
       "date": "2026-12-24",
       "price": 309,
@@ -326,6 +369,18 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5664210",
+      "genres": [
+        "アクション",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664210/e95ffcef78b8324fbe974609958c7acc6b716455/capsule_231x87.jpg?t=1798158922",
+      "title": "百鬼夜市 -Yokai Claw Duel-",
+      "date": "2026-12-24",
+      "price": 420,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5660860",
       "genres": [
         "シミュレーション",
@@ -338,6 +393,30 @@
       "title": "Chess Champs",
       "date": "2026-12-24",
       "price": 119,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5659450",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659450/0252b2ab96939d2b5bac6e0560d360e4484a521b/capsule_231x87_japanese.jpg?t=1798160164",
+      "title": "満潮の日の灯台",
+      "date": "2026-12-24",
+      "price": 140,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5654140",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "カジュアル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654140/834d348942c4b688b459a76215f7608cf96b43bc/capsule_231x87.jpg?t=1798146643",
+      "title": "Master Assassin: Stealth Ops",
+      "date": "2026-12-24",
+      "price": 336,
       "checked": "2026-12-25"
     },
     {
@@ -476,6 +555,17 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5509280",
+      "genres": [
+        "レース"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509280/714f3cefe724af59b195657a4170ad29de3ff941/capsule_231x87.jpg?t=1798159568",
+      "title": "Battle Toy Cars",
+      "date": "2026-12-24",
+      "price": 1120,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5503170",
       "genres": [
         "RPG",
@@ -522,14 +612,48 @@
       "checked": "2026-12-25"
     },
     {
+      "id": "5416430",
+      "genres": [],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/7a898f01650fb0c111a0329478c287cfdd7b4b90/capsule_231x87_alt_assets_0_japanese.jpg?t=1798146072",
+      "title": "The Hero's Legacy",
+      "date": "2026-12-24",
+      "price": 1230,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5407410",
+      "genres": [
+        "アドベンチャー",
+        "パズル"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407410/35f5c02e577f4e57a8d49c3f3c4e0ae749dc406e/capsule_231x87.jpg?t=1798154709",
+      "title": "The Third Day: Resurrected",
+      "date": "2026-12-24",
+      "price": 705,
+      "checked": "2026-12-25"
+    },
+    {
       "id": "5380250",
       "genres": [
         "カジュアル"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380250/c73a1894550716e76b1113b8fed55f5e84ca2692/capsule_231x87.jpg?t=1798145239",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380250/c73a1894550716e76b1113b8fed55f5e84ca2692/capsule_231x87.jpg?t=1798147863",
       "title": "ミルクカエル、もう一度愛して",
       "date": "2026-12-24",
       "price": 1159,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "5218030",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "ホラー"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218030/86eb80217cc863036e4bff9a67f9eeb4a6d06e01/capsule_231x87.jpg?t=1798156052",
+      "title": "おばばの恐怖",
+      "date": "2026-12-24",
+      "price": 300,
       "checked": "2026-12-25"
     },
     {
@@ -708,6 +832,18 @@
       "title": "Rollout Rally",
       "date": "2026-12-24",
       "price": 1120,
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "3564380",
+      "genres": [
+        "アドベンチャー",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564380/49d89550596720d81a66908cd9a81754de4016f2/capsule_231x87.jpg?t=1798158284",
+      "title": "ミームの残響-欠片の海を漂うあなたへ",
+      "date": "2026-12-24",
+      "price": 324,
       "checked": "2026-12-25"
     },
     {
@@ -42731,15 +42867,6 @@
       "title": "The Staring Man | 凝視男",
       "date": "2026-11-09",
       "price": 580,
-      "checked": "2026-11-27"
-    },
-    {
-      "id": "5416430",
-      "genres": [],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/6517e0e7d33d1a30392cba3ca99c7405bc2ba0c9/capsule_231x87.jpg?t=1795317180",
-      "title": "The Hero's Legacy",
-      "date": "2026-11-09",
-      "price": 2050,
       "checked": "2026-11-27"
     },
     {
