@@ -3,6 +3,18 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5825630",
+      "genres": [
+        "カジュアル",
+        "パズル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5825630/c232278a5021ef9bd0a8cc0a8f8ec1022cfe78b6/capsule_231x87.jpg?t=1798322836",
+      "title": "100,000 Passengers Must Escape",
+      "date": "2026-12-26",
+      "price": 705,
+      "checked": "2026-12-27"
+    },
+    {
       "id": "5793640",
       "genres": [
         "シミュレーション"
@@ -23,6 +35,27 @@
       "title": "Don't Lowball My Art",
       "date": "2026-12-26",
       "price": 935,
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "5783200",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5783200/de8b3e019d25bf353294dbffbd4fac540bf2c239/capsule_231x87.jpg?t=1798317030",
+      "title": "Boom and Bust: A Minister's Dilemma",
+      "date": "2026-12-26",
+      "price": 1683,
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "5782190",
+      "genres": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5782190/1e9d600a38fef273fd1dc81438042ab41638db76/capsule_231x87.jpg?t=1798323136",
+      "title": "Parking Panic",
+      "date": "2026-12-26",
+      "price": 705,
       "checked": "2026-12-27"
     },
     {
@@ -59,6 +92,17 @@
       "title": "Knallbunt – Comic Arena Shooter",
       "date": "2026-12-26",
       "price": 0,
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "5615040",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5615040/072751c17426dd7d37fc61b002c39ba349daa9ad/capsule_231x87.jpg?t=1798310904",
+      "title": "핵심간호술기 시뮬레이터 (CNSS)",
+      "date": "2026-12-26",
+      "price": 1127,
       "checked": "2026-12-27"
     },
     {
@@ -105,7 +149,7 @@
         "シミュレーション",
         "カジュアル"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5342180/0ee79043630955656f8b97dd4aff3e9e55d1a333/capsule_231x87.jpg?t=1798282645",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5342180/0ee79043630955656f8b97dd4aff3e9e55d1a333/capsule_231x87.jpg?t=1798313153",
       "title": "Shovel That Snow: Nordic Cleaner",
       "date": "2026-12-26",
       "price": 420,
@@ -146,6 +190,31 @@
       "checked": "2026-12-27"
     },
     {
+      "id": "5030960",
+      "genres": [
+        "シミュレーション",
+        "ホラー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/f39635a14134133afd84e20a331587e8e34887f3/capsule_231x87.jpg?t=1798311678",
+      "title": "PAWN SHIFT",
+      "date": "2026-12-26",
+      "price": 476,
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "4954960",
+      "genres": [
+        "アクション",
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4954960/3dd918c34d428e8b5b8c86fb368659781c280cae/capsule_231x87.jpg?t=1798320111",
+      "title": "Train Trek",
+      "date": "2026-12-26",
+      "price": 0,
+      "checked": "2026-12-27"
+    },
+    {
       "id": "4797000",
       "genres": [
         "アクション",
@@ -167,6 +236,19 @@
       "title": "A Game About Clicking A Rock",
       "date": "2026-12-26",
       "price": 705,
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "4635690",
+      "genres": [
+        "シミュレーション",
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4635690/47f1ab51e35cca8f0ef6efe15be50231008570da/capsule_231x87_japanese.jpg?t=1798317008",
+      "title": "天空，草地，我的小鱼",
+      "date": "2026-12-26",
+      "price": 504,
       "checked": "2026-12-27"
     },
     {
@@ -557,7 +639,7 @@
     {
       "id": "5519820",
       "genres": [],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5519820/c8282521c2d2175d8a655bed20d998a3fb46dc1e/capsule_231x87.jpg?t=1798298296",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5519820/c8282521c2d2175d8a655bed20d998a3fb46dc1e/capsule_231x87.jpg?t=1798321131",
       "title": "BUBBA PEG SURVIVORS",
       "date": "2026-12-25",
       "price": 336,
@@ -93551,19 +93633,6 @@
       "title": "Hook Party Arena",
       "date": "2026-08-18",
       "price": 435,
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "4954960",
-      "genres": [
-        "アクション",
-        "ストラテジー",
-        "カジュアル"
-      ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4954960/96742ffd3e46b3c7985c5bc824c5a8a76cdaf296/capsule_231x87.jpg?t=1795759523",
-      "title": "Train Trek",
-      "date": "2026-08-18",
-      "price": 1900,
       "checked": "2026-11-28"
     },
     {
