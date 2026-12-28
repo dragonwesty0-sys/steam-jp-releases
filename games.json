@@ -3,6 +3,63 @@
   "backfill_next_page": null,
   "games": [
     {
+      "id": "5837260",
+      "genres": [
+        "パズル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5837260/5f2a92af3953c5ad2f18f25ba430df7667a9d1e9/capsule_231x87.jpg?t=1798447365",
+      "title": "RETROPULSE Lunar",
+      "date": "2026-12-28",
+      "price": 252,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5800290",
+      "genres": [
+        "RPG",
+        "ストラテジー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5800290/26b6518c83642247e007967019c261f3c41a5524/capsule_231x87.jpg?t=1798444834",
+      "title": "アストラ・タクティクス",
+      "date": "2026-12-28",
+      "price": 1125,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5642890",
+      "genres": [
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642890/684db0182e736355dfb33142ed622613bbe9b01b/capsule_231x87_japanese.jpg?t=1798445086",
+      "title": "Bunker Dice",
+      "date": "2026-12-28",
+      "price": 564,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5166720",
+      "genres": [
+        "シミュレーション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5166720/3c169bbf6715e1be27638c400f950ec06ee66050/capsule_231x87.jpg?t=1798447051",
+      "title": "Kofu Railway",
+      "date": "2026-12-28",
+      "price": 1344,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "3954480",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3954480/cf02a237ae67b5aa309b315063c7f5eb60aa02d1/capsule_231x87_japanese.jpg?t=1798445925",
+      "title": "返金シミュレーター",
+      "date": "2026-12-28",
+      "price": 224,
+      "checked": "2026-12-28"
+    },
+    {
       "id": "5811120",
       "genres": [
         "パズル"
@@ -75,10 +132,7 @@
     },
     {
       "id": "5793120",
-      "genres": [
-        "ストラテジー",
-        "カジュアル"
-      ],
+      "genres": [],
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5793120/6eb0bd6cdf1889b3fbb3df4f1252563cfee1f874/capsule_231x87_japanese.jpg?t=1798414033",
       "title": "ブンシンバトル",
       "date": "2026-12-27",
@@ -94,6 +148,17 @@
       "title": "Hanabing! ~Firework Weaver~",
       "date": "2026-12-27",
       "price": 960,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5782950",
+      "genres": [
+        "ホラー"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5782950/fb08d48a22d2f5a2429256308853a62589b69a0b/capsule_231x87.jpg?t=1798443914",
+      "title": "Backrooms: Trapped Inside",
+      "date": "2026-12-27",
+      "price": 1120,
       "checked": "2026-12-28"
     },
     {
@@ -166,6 +231,42 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "5677710",
+      "genres": [
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5677710/50e82694a2413c271d4f407c76c44405dcf2edc3/capsule_231x87.jpg?t=1798428252",
+      "title": "Dice Go Boom",
+      "date": "2026-12-27",
+      "price": 788,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5672210",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5672210/f231da2963732cabb6b0437fbcbd6481538447d3/capsule_231x87.jpg?t=1798442401",
+      "title": "Dig Through a Mountain",
+      "date": "2026-12-27",
+      "price": 920,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5665390",
+      "genres": [
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5665390/ed081c26b1ad1b2c36dc0756262977a74a6a68cd/capsule_231x87.jpg?t=1798422985",
+      "title": "高校野球マネージャー",
+      "date": "2026-12-27",
+      "price": 1200,
+      "checked": "2026-12-28"
+    },
+    {
       "id": "5660850",
       "genres": [
         "アクション",
@@ -201,6 +302,17 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "5633140",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5633140/284735988da1478c329e1a9c09d8b0224a510fbd/capsule_231x87.jpg?t=1798437877",
+      "title": "Soul Of Sin",
+      "date": "2026-12-27",
+      "price": 760,
+      "checked": "2026-12-28"
+    },
+    {
       "id": "5611750",
       "genres": [
         "ストラテジー",
@@ -217,7 +329,7 @@
       "genres": [
         "シミュレーション"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5556410/24155e9725e5531e88451b80da2326711572b4f4/capsule_231x87.jpg?t=1798404766",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5556410/24155e9725e5531e88451b80da2326711572b4f4/capsule_231x87.jpg?t=1798427511",
       "title": "Taxi: On Duty – A Taxi Simulator",
       "date": "2026-12-27",
       "price": 830,
@@ -251,10 +363,22 @@
         "アクション",
         "ストラテジー"
       ],
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5321580/cc04b65413b92b2ff84bdae7ebaaf2b15fe3e0ab/capsule_231x87_japanese.jpg?t=1798391943",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5321580/cc04b65413b92b2ff84bdae7ebaaf2b15fe3e0ab/capsule_231x87_japanese.jpg?t=1798445765",
       "title": "トロッコ問題は、問題じゃない。",
       "date": "2026-12-27",
       "price": 704,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "5282060",
+      "genres": [
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5282060/194c8688d57889d8b1548b414447c2b11d15a508/capsule_231x87_japanese.jpg?t=1798426546",
+      "title": "ファッションモール物語",
+      "date": "2026-12-27",
+      "price": 1350,
       "checked": "2026-12-28"
     },
     {
@@ -301,6 +425,17 @@
       "title": "Pawns into the Dark",
       "date": "2026-12-27",
       "price": 837,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "4228670",
+      "genres": [
+        "RPG"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4228670/94ca2583d0f30a783b673aeb8ba385a09ec173ce/capsule_231x87_japanese.jpg?t=1798439306",
+      "title": "天空街のエウディア",
+      "date": "2026-12-27",
+      "price": 720,
       "checked": "2026-12-28"
     },
     {
@@ -361,6 +496,17 @@
       "title": "Mechshire Saga",
       "date": "2026-12-27",
       "price": 1008,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "3222720",
+      "genres": [
+        "アクション"
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3222720/792c4a2275494f0928d33c8fa01b40d1a56f2453/capsule_231x87_japanese.jpg?t=1798426757",
+      "title": "蜃海",
+      "date": "2026-12-27",
+      "price": 1530,
       "checked": "2026-12-28"
     },
     {
